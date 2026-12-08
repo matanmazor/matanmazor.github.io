@@ -1,9 +1,9 @@
 ---
 title: "Behavioural Markers of Consciousness Shape Moral Status Judgments"
-collection: preprints
-permalink: /preprint/2026-03-06-behavioural
-date: 2026-03-06
-venue: 'arXiv'
+collection: publications
+permalink: /publications/2026-12-08-behavioural
+date: 2026-12-08
+venue: 'Open Mind'
 github: 'https://github.com/matanmazor/dimensions_of_moral_status'
 osf: 'https://osf.io/8kyft'
 psyarxiv: 'https://osf.io/preprints/psyarxiv/usc83_v1'
